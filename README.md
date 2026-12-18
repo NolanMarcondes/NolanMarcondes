@@ -51,8 +51,8 @@
 
 ## 📌 Featured projects
 
-- [🐄 CowGame](https://github.com/NolanMarcondes/CJOPROO): a 2D farm game in C++ with raylib, made as a final project for a C++ class.
-- [🐝 Floresta do Código](https://github.com/NolanMarcondes/CJOTAV1): a 2D arcade shooter built with Phaser 3 and Vite. You play Bit, a programmer bee who fights the Green Bug virus.
+- [🐄 CowGame](https://github.com/NolanMarcondes/cowgame): a 2D farm game in C++ with raylib, made as a final project for a C++ class.
+- [🐝 Floresta do Código](https://github.com/NolanMarcondes/floresta-do-codigo): a 2D arcade shooter built with Phaser 3 and Vite. You play Bit, a programmer bee who fights the Green Bug virus.
 - [🐾 SOS Pet](https://github.com/NolanMarcondes/SosPet): a web app for animal protection, with an Angular front end and a Spring Boot back end.
 - [🚗 FreeWay](https://nolanmarcondes.github.io/FreeWay/): a browser game inspired by the Atari classic, made with p5.js.
 - [🌆 Barcelona website](https://nolanmarcondes.github.io/trabalho-barcelona/index.html): a website about the city's history, sights and food, built with HTML and CSS.
