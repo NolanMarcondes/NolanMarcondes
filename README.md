@@ -49,3 +49,15 @@ I'm a software development intern at GSW, where I work remotely, and I'm studyin
     </td>
   </tr>
 </table>
+
+## GitHub stats
+
+<img src="./assets/languages.svg" alt="Languages used across Nolan's repositories, counted by main language" width="100%">
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NolanMarcondes/NolanMarcondes/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NolanMarcondes/NolanMarcondes/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating Nolan's GitHub contribution graph" src="https://raw.githubusercontent.com/NolanMarcondes/NolanMarcondes/pacman-output/pacman-contribution-graph.svg" width="100%">
+</picture>
