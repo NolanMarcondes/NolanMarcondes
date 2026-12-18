@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Build assets/terminal.svg: the terminal card at the top of the profile,
+"""Build assets/profile-card.svg: the terminal card at the top of the profile,
 with an animated ASCII portrait on the left and the profile lines on the right.
 
 The photo itself is never committed. Run this locally when the photo or the
 profile lines change:
 
-    python3 scripts/generate_ascii_card.py path/to/photo.jpg assets/terminal.svg
+    python3 scripts/generate_ascii_card.py path/to/photo.jpg assets/profile-card.svg
 
 Optional: --crop LEFT,TOP,RIGHT,BOTTOM (pixels) to cut the photo first.
 Needs Pillow.

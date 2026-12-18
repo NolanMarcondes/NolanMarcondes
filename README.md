@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Nolan Marcondes, Software Developer from Taubaté, Brazil. Intern at GSW, studying Systems Analysis and Development at IFSP. Works with C#, Python, C++, Java and TypeScript." width="100%">
+  <img src="./assets/profile-card.svg" alt="Nolan Marcondes, Software Developer from Taubaté, Brazil. Intern at GSW, studying Systems Analysis and Development at IFSP. Works with C#, Python, C++, Java and TypeScript." width="100%">
 </p>
 
 # Nolan Marcondes
